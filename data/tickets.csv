@@ -1,0 +1,340 @@
+id,text,category,priority
+1,"Hey team, my vpn keeps disconeccting every 5 minutes since this morning. Also my outlook is lagging big time, but mainly fix the vpn so I can work pls.",VPN,Medium
+2,cant connect to GlobalProtect from home. getting error 404 or something. need access to internal dev servers ASAP for the release.,VPN,High
+3,wifi is slow,VPN,Low
+4,"Hello support, I am traveling and unable to authenticate via the DUO push on my phone when trying to log into the corporate VPN. Can someone reset my session?",VPN,Medium
+5,CRITICAL OUTAGE: Entire engineering team in the EMEA region cannot access the staging environment because the VPN gateway is completely unresponsive. Fix this now!,VPN,Critical
+6,vpn wont let me in. invalid credentials error even though i just changed my password yesterday. same thing happens on mobile app too.,VPN,Medium
+7,"Hi, just a quick question. Do we use the US-East or EU-Central gateway when connecting to the VPN from our London office? Thanks!",VPN,Low
+8,My vpn connection drops whenever I lock my screen. Is there a setting I need to change? Plus my mouse batteries died.,VPN,Low
+9,URGENT! Connected to VPN but cannot resolve any internal hostnames or reach Jira. Did the DNS settings change over the weekend?,VPN,High
+10,help vpn broken,VPN,Medium
+11,Good morning. I recently got a replacement laptop and need the client installed for the secure remote network. What's the installer path?,VPN,Low
+12,The secure tunnel keeps dropping packet data randomly during heavy git pushes. It is blocking my PR reviews.,VPN,Medium
+13,Authentication failed repeatedly on the remote access gateway. Account might be locked out now.,VPN,High
+14,can u help me setup vpn on my personal ipad? sometimes i like to check emails from the couch on weekends.,VPN,Low
+15,Network connection keeps timing out when trying to establish the TLS tunnel for the remote gateway. Tried reinstalling but same issue.,VPN,Medium
+16,DISASTER. None of the remote contractors can connect to the core database through the virtual private network. Production deployments are halted.,VPN,Critical
+17,"Hey, my remote access login says certificate expired. What do I do?",VPN,Medium
+18,"vpn speed is really slow today, taking forever to download docker images. is the datacenter having issues?",VPN,Low
+19,Unable to connect to the internal network from home using the standard client. Getting error code 800.,VPN,Medium
+20,Please grant VPN access for the new contractor joining next Monday. They need access to the internal wiki and repo.,VPN,Low
+21,"Hey team, I cant connect to GlobalProtect today. It just says connecting... forever and never logs me in. Also my mouse is acting laggy, but main thing is I need the vpn for client demo in 20 mins. Pls help!!",VPN,High
+22,vpn down,VPN,Low
+23,Authentication failed error code 691 when trying to launch the company VPN client from my home wifi. I restarted my laptop twice already.,VPN,Medium
+24,"Since the update last night I cant reach internal staging servers without turning on the vpn, but when the vpn is on my internet stops working completely. This is blocking all my deployments.",VPN,High
+25,Need help setting up the new vpn profile on my personal iPad so I can check emails over the weekend. Thanks.,VPN,Low
+26,"The secure gateway is rejecting my MFA push notification. I approve it on my phone but the client just times out. Brand new laptop, never had this issue before.",VPN,Medium
+27,URGENT!!!! EVERYONE IN THE ENG TEAM IS LOCKED OUT OF THE VPN. WE CANT DEPLOY ANY HOTFIXES TO PRODUCTION. FIX NOW PLEASE.,VPN,Critical
+28,forgot my vpn password after vacation. can someone reset it? also my monitor is flickering.,VPN,Low
+29,Getting certificate untrusted warning when trying to connect to the EU vpn endpoint. Should I just click bypass or is something broken?,VPN,Medium
+30,My vpn disconnects every 10 minutes like clockwork. Drops the SSH session I have open. Super annoying when coding.,VPN,Medium
+31,Is the VPN down right now? Nothing is loading and my ping is timing out to the internal wiki.,VPN,Medium
+32,"just need access to internal repo via vpn, not sure which client to download from the portal. macbook user here.",VPN,Low
+33,VPN client keeps crashing right after entering my credentials. Tried reinstalling the app twice but no luck.,VPN,Medium
+34,Traveling abroad and the hotel firewall seems to block the corporate vpn ports entirely. Is there an alternative port I can configure?,VPN,High
+35,vpn wont connect. error 404 server not found. help.,VPN,Medium
+36,Can we get split tunneling enabled for my account? Routing all my home web traffic through the office vpn is making Netflix super slow at night.,VPN,Low
+37,Completely locked out of my account after three bad vpn attempts because I forgot I changed my domain password yesterday.,VPN,Low
+38,"The primary VPN pool is exhausted, getting IP assignment failed errors. We have 5 new hires unable to onboard today because of this.",VPN,High
+39,Why does the vpn require me to re-authenticate every single hour now? It used to last all day. Did policy change?,VPN,Low
+40,Critical incident: The main VPN concentrator just rebooted unexpectedly and now nobody can establish a secure tunnel. Board meeting prep is affected.,VPN,Critical
+41,"Hey I need to reset my password for Jira, also my mouse is lagging a lot but main thing is Jira login.",Password,Medium
+42,forgot pwd,Password,Low
+43,URGENT!!! I am locked out of the main billing dashboard right before the client demo. My password expired and the reset email is not arriving. Fix this NOW!,Password,Critical
+44,"Hi team, I changed my network password yesterday but now my vpn wont connect and sometimes it says bad credentials. Can u help?",Password,Medium
+45,How do I update my SSO pin? I looked in confluence but could not find the right menu.,Password,Low
+46,My laptop forced a restart and now my windows login password doesnt work?? I am sure I typed it right. Plz help cant get into anything.,Password,High
+47,im locked out again lol. 3rd time this week. make it something easy like winter2024,Password,Low
+48,Need a temp password for the staging environment database. Also need access to the AWS console if possible.,Password,Medium
+49,Error when logging into slack: invalid credentials. I tried resetting via the link but it says token expired every single time.,Password,Medium
+50,Can someone reset the password for the shared test account? Someone changed it and didnt document it in the wiki.,Password,Low
+51,Help! Someone tried to hack my account and now my password is changed without my permission. I am freaking out.,Password,Critical
+52,Password reset requested for GitHub access. My current one stopped working after the update.,Password,Medium
+53,hey my password for email expired while on vacation and now i cant get back in to setup my out of office either,Password,High
+54,Just wondering what the policy is for password rotation length? Does it have to be 12 chars or 14?,Password,Low
+55,Account locked due to too many failed attempts on the internal HR portal. Please unlock and send a temporary passcode.,Password,Medium
+56,RESET PASS WORK EMAIL PLZ,Password,High
+57,Every time I open Outlook it asks for my password again even though I click remember me. Is this a credential manager bug or password issue?,Password,Low
+58,Locked out of production server root access. Need a credential reset immediately before deployment fails.,Password,High
+59,forgot my password to the zoom room tablet in conference room b,Password,Low
+60,Can you reset my credentials? I am locked out of the VPN and my email on my phone keeps prompting for login details.,Password,Medium
+61,forgot my password again lol can u reset it to Test1234! thx,Password,Low
+62,I cant log into the CRM and also my mouse is broken. But mostly I need my password reset because I got locked out after 3 attempts.,Password,Medium
+63,URGENT!!! My account is locked and I have a client demo in 10 minutes. Fix my password now!,Password,Critical
+64,"Hey team, need a temp password for the Jira workspace. Mine expired and the self-service portal is throwing a 500 error.",Password,Medium
+65,pwd reset pls,Password,Low
+66,"Hi, I just came back from PTO and I have completely forgotten my network login. Tried guessing a few times and now it says account disabled.",Password,Medium
+67,Can someone help me change my SSO PIN? Wait actually my main issue is I forgot my domain password entirely and can't access my email.,Password,High
+68,im locked out of slack and github. pretty sure hackers didnt get me i just forgot what i typed yesterday morning smh,Password,Low
+69,"Password expiration notification popped up, but when I click the link to update it nothing happens. Using Firefox on Linux.",Password,Low
+70,Locked out of workstation. Keeps saying bad credentials even though I wrote it down on a sticky note. Please reset.,Password,Medium
+71,Need help with my credentials. Every time I open Outlook it asks for my password again and won't accept my normal login. Might be a credential manager bug?,Password,Medium
+72,Halp! Locked out of the VPN before the all-hands meeting. Need password reset ASAP.,Password,High
+73,hi i need to reset my password for the internal wiki page. thanks.,Password,Low
+74,The password reset email is not arriving in my inbox. I checked spam too. Please force a reset on the backend.,Password,Medium
+75,Forgot password. Name is Alex in marketing.,Password,Low
+76,"My laptop forced a restart and now my disk encryption passphrase isn't working. Wait, no, that's BitLocker, but my Windows login password is also failing. Help!",Password,High
+77,Forgotten password reset request for database admin access. Extremely critical for the deployment tonight!,Password,Critical
+78,"pls reset my password, i keep typing it wrong",Password,Low
+79,Can you update my LDAP password? The script I use for local testing keeps failing authentication.,Password,Low
+80,"I tried resetting my password via the app, but the SMS code never came. Now I am totally locked out of my corporate Apple ID.",Password,Medium
+81,Hey I need to get into Jira. My old account is locked out and I cant see any of the sprint boards. Can u fix this asap?,Access,Medium
+82,I cant log into my workstation this morning. It says my domain account is disabled. Also my desk chair is squeaking really bad. Main issue is the login though.,Access,High
+83,URGENT!!! NOBODY ON THE SALES TEAM CAN ACCESS SALESFORCE RIGHT NOW. WE ARE LOSING DEALS BECAUSE OF THIS ERROR CODE 403.,Access,Critical
+84,Need access to the github repo for project-alpha. My manager approved it via slack yesterday.,Access,Low
+85,"Hi team, I forgot my password over the weekend. Tried to use self-service reset but it keeps sending the verification code to my old phone number that I don't use anymore. Can you manually reset it?",Access,Medium
+86,vpn wont connect. keep getting authentication failed. need to work from home today because of the snow storm.,Access,High
+87,new hire starting monday needs access to email and slack. name is john doe.,Access,Low
+88,Why do I keep getting locked out of confluence every time I try to update the docs? It happens like every 10 minutes and my keyboard is also sticking.,Access,Low
+89,Access request for AWS console production env. Dev lead said it was okay.,Access,Medium
+90,locked out,Access,Low
+91,Im trying to log into the HR portal to check my benefits but it says unauthorized user. Has my role changed or something?,Access,Low
+92,Production database is throwing permission denied for the app user. Everything is down! Fix this now!,Access,Critical
+93,Can someone grant me read access to the analytics Tableau workspace? Marketing team told me I should be able to view the dashboards.,Access,Low
+94,My Okta verify app stopped sending push notifications after my phone updated last night. Now I cant log into anything.,Access,High
+95,Need to share a folder on Google Drive with an external contractor but the permission settings are greyed out. Also my mouse battery died.,Access,Low
+96,Lost my keycard badge at lunch. Can't get back into the building or through the server room turnstile.,Access,High
+97,password expired and now i cant access outlook or zoom. help.,Access,Medium
+98,Grant admin privileges to my local machine please. Need to install python packages.,Access,Low
+99,Single sign on is broken for all internal tools. Nobody can get past the login screen.,Access,Critical
+100,Hey I forgot my password again pls reset it ASAP before the sprint planning meeting starts in 10 mins.,Access,High
+101,Need access to github repo for the new mobile project. My manager approved it via slack yesterday. Thanks.,Access,Low
+102,Why cant i log into Jira??? It keeps saying invalid credentials even though I just changed it using the self service portal. Also my mouse is lagging badly.,Access,Medium
+103,req: VPN access for remote work starting next week. please setup.,Access,Low
+104,URGENT!!!! PRODUCTION SERVER DOWN FOR ME BECAUSE I DONT HAVE SSH KEYS CONFIGURED PROPERLY AFTER THE LAPTOP SWAP. FIX NOW.,Access,Critical
+105,"Hi team, I need to get added to the AWS-Dev-Us-East IAM group. Sarah Jenkins said it was okay to loop me in on the infrastructure stuff.",Access,Low
+106,locked out of my account after entering wrong pin three times on Okta verify push notification. help pls.,Access,Medium
+107,Can someone give me access to Figma? I am trying to view the latest wireframes for the checkout flow but it says request access.,Access,Low
+108,My Okta verify app is not syncing and I cannot get into my email or Slack. This is blocking all my work for the day.,Access,High
+109,"Need access to the staging database for running some manual queries. My manager is out sick so I couldnt get his signature, but he said yes in an email last week.",Access,Medium
+110,access denied error when opening Salesforce. Did my license expire?,Access,Medium
+111,"New hire starting Monday needs accounts created for Slack, Google Workspace, and Jira. Please provision ASAP.",Access,Medium
+112,password reset,Access,Low
+113,I think my account was compromised because I got a weird login alert from Russia. Please disable my access immediately and reset everything.,Access,Critical
+114,Need admin rights on my local dev machine to install Docker and some Python packages. Also my printer is out of ink.,Access,Low
+115,Cant access the shared drive on the network server. It says network path not found when I try to map the drive letter.,Access,Medium
+116,Please remove John Doe from the billing department sharepoint site since he transferred teams.,Access,Low
+117,Single sign on is broken for me across all internal tools. Keeps looping back to the login screen over and over.,Access,High
+118,Hey can u add me to the QA testing slack channel? Thx.,Access,Low
+119,Api keys for the payment gateway are throwing 403 forbidden errors in our staging environment. We need this fixed to test the release.,Access,High
+120,hey i forgot my password to Jira again can u reset it pls? also my mouse is lagging,Access,Low
+121,Need urgent access to the AWS prod console for the hotfix deployment happening in 20 mins.,Access,Critical
+122,"new hire starting monday need a laptop setup with github, slack, and salesforce access. her name is Sarah Jenkins.",Access,Medium
+123,why cant i get into the finance shared folder? i need to approve invoices today.,Access,High
+124,vpm is not working,Access,Medium
+125,Locked out of my account after vacation. Tried typing my old password and now it says disabled.,Access,Medium
+126,Can someone grant me read access to the analytics-db postgres database? Need it for a report.,Access,Low
+127,URGENT!!!! EVERYONE IN MARKETING LOST ACCESS TO GOOGLE DRIVE THIS IS UNACCEPTABLE FIX NOW,Access,High
+128,im trying to log into confluence and it keeps saying 403 forbidden. weird because it worked yesterday.,Access,Low
+129,"Please remove permissions for John Doe who left the team last Friday, and give his admin rights to me.",Access,Medium
+130,"authenticator app broke when i got a new phone, cant get my 2fa codes for Okta",Access,High
+131,hi can u add me to the slack channel #sec-ops? thanks.,Access,Low
+132,My Figma license expired and I cant open my design files for the client meeting in one hour.,Access,High
+133,forgot login details,Access,Low
+134,"Need provisioning for a contractor joining tomorrow. Needs SSO, email, and Jira project board write access.",Access,Medium
+135,Getting a cert error when trying to SSO into Workday. Is the cert expired?,Access,Medium
+136,pls reset my password for domian login,Access,Low
+137,Main database cluster root access compromised! Revoke all keys immediately and provision new ones for the on-call dev.,Access,Critical
+138,"Not sure if this is IT or HR, but my badge isnt unlocking the 3rd floor turnstile this morning.",Access,Low
+139,Can you check why my VPN disconnects every 10 minutes? Also need access to the legacy billing portal.,Access,Medium
+140,my monitor is flickering like crazy when i move my desk up and down. also need a new mouse. main issue is the screen.,Hardware,Medium
+141,keyboard broken,Hardware,Low
+142,Laptop battery won't hold a charge for more than 20 minutes. It dies as soon as I unplug it from the wall. Pretty urgent since I have field visits today.,Hardware,High
+143,"Smoke came out of my docking station and now my setup is totally dead. This is ridiculous, I cant work at all!! FIX NOW",Hardware,Critical
+144,External hard drive not spinning up. Tried three different USB ports on my ThinkPad. Is it fried?,Hardware,Low
+145,The fan on my laptop sounds like a jet engine taking off even when just browsing Confluence. Also my password expired.,Hardware,Medium
+146,Webcam is showing a green screen tint during all Zoom calls. Drivers are up to date.,Hardware,Low
+147,printer in room 4B is eating paper again and saying paper jam when there is none. can someone look at it?,Hardware,Low
+148,Headset USB dongle broke off inside the USB port. The port is ruined and I can't get the broken piece out.,Hardware,Medium
+149,Bluetooth mouse keeps disconnecting randomly every few minutes. Replaced batteries twice already.,Hardware,Low
+150,My second monitor is not being detected by Windows. I checked the HDMI cable and it is plugged in tight.,Hardware,Medium
+151,Coffee spilled directly onto my mechanical keyboard. Some keys are sticky and others dont work at all now.,Hardware,Medium
+152,Conference room 3 display panel won't turn on for the all-hands meeting starting in 10 minutes. Main issue is the screen.,Hardware,High
+153,ethernet port on my Dell latitude feels loose and the network keeps dropping out unless I hold the cable at a weird angle.,Hardware,Medium
+154,server room AC unit failure warning light is blinking red. hardware temps are rising fast.,Hardware,Critical
+155,sitting chair cylinder is sinking all the way down automatically. my back hurts.,Hardware,Low
+156,USB-C charging port on laptop is very loose and only charges if I prop it up with a book.,Hardware,High
+157,My YubiKey hardware token is not being recognized by the laptop USB port. Need access to Jira.,Hardware,Medium
+158,the left click button on my issued dell mouse stopped clicking. its totally mushy.,Hardware,Low
+159,Laptop blue screened twice today with hardware error codes related to RAM. Need diagnostics run.,Hardware,High
+160,My monitor keeps flickering when I move my desk up and down. Also my mouse battery died. Fix the screen pls,Hardware,Low
+161,The power supply on my dev machine just made a loud pop and smelled like burning plastic. Computer won't turn on at all now. Need help asap,Hardware,Critical
+162,Key b and key n are stuck on my keyboard. spilled some coffee earlier. Can I get a replacement?,Hardware,Low
+163,USB ports on the left side of my laptop stopped working. None of my thumb drives are recognized.,Hardware,Medium
+164,docking station isnt charging my laptop anymore. light is amber instead of green. battery is at 10 percent,Hardware,High
+165,"Headset mic is broken, people on zoom cant hear me. Plus outlook keeps crashing every time I open it.",Hardware,Medium
+166,Need a new second monitor. The old one has a purple vertical line right down the middle.,Hardware,Low
+167,Conference room B projector wont display anything from my macbook via hdmi or usb-c. Meeting starts in 10 mins!!!,Hardware,High
+168,webcam is super blurry on teams calls. tried cleaning the lens but no difference,Hardware,Low
+169,fan is making a jet engine sound constantly and laptop is burning hot to the touch. thermal paste issue?,Hardware,Medium
+170,Ergonomic mouse scroll wheel is broken. Keeps jumping up and down randomly when I scroll through code.,Hardware,Low
+171,Ethernet port on my laptop is loose. Cable keeps falling out unless I tape it in place. Need a new one.,Hardware,Low
+172,Server rack #4 chassis fan failure alarm is beeping loudly in the server room. Please check hardware.,Hardware,Critical
+173,"My badge reader isn't letting me into the third floor engineering area, and the monitor stand is wobbly.",Hardware,Low
+174,External hard drive clicks loudly and fails to mount. All my local backups are on there. Please help!,Hardware,High
+175,Printer on 2nd floor is eating paper every time I try to print a PDF. Also ran out of staples.,Hardware,Low
+176,Laptop battery drains from 100 to 0 in about 20 minutes without being plugged in. Defective battery.,Hardware,Medium
+177,Bluetooth module keeps disappearing from device manager. Cant connect my wireless keyboard or mouse.,Hardware,Medium
+178,The space bar on this loaner laptop requires me to hit it really hard or it misses spaces. Typing is annoying.,Hardware,Low
+179,Graphics card is artifacting heavily in CAD software. Pink squares all over the screen and then blue screen.,Hardware,High
+180,"Hey team, my slack keeps crashing every time I try to join the all-hands huddle. Also my mouse is clicking twice sometimes, but the slack thing is what I need fixed ASAP so I can hear the updates.",Software,High
+181,excel wont open. keeps giving error code 0x80004005. need for Q3 review due in 2 hours pls help,Software,High
+182,vscode update installed overnight and now none of my extensions are working properly. prettier and gitlens are just gone. kinda slowing me down.,Software,Medium
+183,Can someone install node.js on my laptop? I need it for the new project repo. Tried doing it myself but got permission denied.,Software,Low
+184,"zoom is super laggy today. video freezes every few mins. my wifi is fine though, checked speedtest.",Software,Low
+185,NOT HAPPY. The new enterprise browser rollout just wiped all my saved bookmarks and password history. I have client demos in 30 minutes and I cant log into anything! Fix this immediately.,Software,Critical
+186,hey so i forgot my password to Jira and locked out my account after 3 tries oops. can u reset?,Software,Low
+187,outlook is not syncing my calendar appointments properly. some meetings from mobile arent showing up on desktop and I missed a 1-on-1 with my director. please look into this sync issue.,Software,Medium
+188,intellij license expired yesterday. renewal popup doesnt work when i click it. stuck on evaluation mode.,Software,Medium
+189,figma desktop app is stuck on a infinite loading screen. tried clearing cache in appdata folder like stackoverflow said but no luck. also my desk lamp is flickering but main issue is figma.,Software,Medium
+190,vpn client disconnects every 10 minutes. makes working from home impossible. need a fix or a new client version installed.,Software,High
+191,pls add me to the github repo for project-phoenix. dev team said they invited me but i got no email.,Software,Low
+192,my terminal app looks weird after the macos update. fonts are all messed up and unicode symbols show as boxes.,Software,Low
+193,critical bug in our staging environment database tool. pgadmin throws fatal connection error for everyone on the floor. nobody can query staging DB.,Software,Critical
+194,not sure if this is IT or HR but my workday profile name is spelled wrong (middle name missing). can someone fix it in the software?,Software,Low
+195,"postman won't send POST requests, just spins infinitely. GET requests work fine though. weirdest bug ever.",Software,Low
+196,antivirus software keeps flagging our internal build script as a trojan and quarantining the .exe file. need IT to whitelist it.,Software,High
+197,notion desktop app is logging me out randomly every hour. have to re-enter 2fa constantly. very annoying.,Software,Low
+198,docker desktop fails to start daemon. virtual machine virtualization enabled in bios already. tried reinstalling twice.,Software,Medium
+199,can i get a license for adobe acrobat pro? need to edit some pdfs for a contract.,Software,Low
+200,"Hey team, my slack keeps crashing every time I try to join the all-hands huddle. Also my mouse battery is dead, but main issue is slack crashing please help.",Software,Medium
+201,excel wont open. keeps giving error code 0xc0000142. need this fixed asap for the quarterly report due at 5pm today!!!!,Software,High
+202,"Hi, I just got a new laptop and I need to install the Adobe Creative Cloud suite. My manager approved the license last week. Let me know if you need any info.",Software,Low
+203,Outlook is acting super weird. emails are not syncing and sometimes it closes by itself. restarted twice already.,Software,Medium
+204,The latest version of our internal CRM app crashes when clicking export. Is this a bug or do I need to clear cache?,Software,Low
+205,"Cannot login to Jira. It says invalid credentials even though I reset my password this morning. Plus my VPN is slow, but Jira is the big blocker.",Software,Medium
+206,prod database connection tool (DBeaver) wont start up. getting a jvm error on launch. blocked on dev work.,Software,High
+207,Can someone push the new zoom update to my machine? IT policy is blocking the auto-update and I need the new breakout room features.,Software,Low
+208,visual studio code is frozen completely. spinning wheel of death for 20 mins. lost unsaved changes probably.,Software,Medium
+209,our entire department cant access confluence right now. getting 504 gateway timeout across the board.,Software,Critical
+210,Hey my notion app is logging me out randomly every few hours. Pretty annoying.,Software,Low
+211,python environment is totally borked after the latest security patch pushed to my macbook. pip won't run and virtualenv is missing.,Software,Medium
+212,where is the download link for the corporate vpn client? changed my machine and need it back.,Software,Low
+213,github desktop app throwing auth errors constantly. tried logging out and back in.,Software,Medium
+214,"word keeps freezing when I insert images. Also the printer on floor 3 is jammed, but Word is what I need fixed.",Software,Low
+215,figma desktop app is showing a black screen. Web version works fine though.,Software,Low
+216,intellij IDEA license expired error even though renewal went through yesterday.,Software,High
+217,teams notifications stopped working entirely. missing messages from my lead.,Software,Medium
+218,can u install spotify on my work mac? Need music to code.,Software,Low
+219,password manager app (1password) extension disappeared from chrome and wont reinstall from self-service portal.,Software,Medium
+220,wifi keeps dropping in meeting room 4b every 10 mins. also the coffee machine is broken.,Network,Medium
+221,VPN wont connect at all from home. keeps giving error 807. need this fixed asap for client demo.,Network,High
+222,my ethernet cable isnt working. light on switch is blinking amber. tried a different cable same thing.,Network,Low
+223,office internet is down entirely on the 3rd floor. nobody can reach internal jira or external sites.,Network,Critical
+224,dns resolution seems super slow today loading github and aws consoles. could be ISP issue?,Network,Low
+225,cant access the shared network drive Z: after the recent patch update. please help.,Network,Medium
+226,guest wifi portal wont load the login page on mobile devices. visitors complaining.,Network,Low
+227,vpn disconnects every time i switch from wifi to wired lan. very annoying when moving around office.,Network,Low
+228,ping to our staging server is over 400ms today. performance testing is impossible.,Network,Medium
+229,firewall is blocking my ssh connection to the dev box on port 2222. can you whitelist my ip?,Network,Medium
+230,network printer on 2nd floor is offline. i tried pinging its ip and got timeout.,Network,Low
+231,entire building lost core routing. switches are unresponsive. Tier 1 incident declared.,Network,Critical
+232,my laptop cant see any 5ghz wifi networks only 2.4ghz. driver is up to date.,Network,Low
+233,ssl vpn client keeps prompting for MFA token twice and then drops connection. fix please.,Network,Medium
+234,packet loss on zoom calls is terrible today. losing connection to the company vpn too.,Network,Medium
+235,static ip assignment on my dev machine got wiped out after reboot. need help resetting it.,Network,Low
+236,router in branch office HQ-North caught fire. connection totally severed.,Network,Critical
+237,proxy server keeps throwing 502 bad gateway for all internal domains.,Network,High
+238,cant connect to database via pgadmin. network timeout error every time.,Network,High
+239,network share is super slow when opening large PSD files. is bandwidth throttled?,Network,Low
+240,wifi keeps dropping every 5 mins in conf room B. also the coffee machine is broken.,Network,Medium
+241,cant connect to vpn from home. getting error 807. need this fixed asap for client demo at 2pm.,Network,High
+242,my ethernet cable isnt working. tried a new one still nothing.,Network,Low
+243,the entire 3rd floor lost internet access completely. nobody can reach internal servers or the web.,Network,Critical
+244,"ping to db is super slow today. could be network or db issue, but i think its network because outlook is also lagging.",Network,Medium
+245,net slow,Network,Low
+246,guest wifi portal wont load the login page on mobile devices. works fine on laptops tho.,Network,Low
+247,vpn keeps disconnecting every time i lock my macbook. very annoying.,Network,Low
+248,office network is down. nobody can access gitlab or Jira. FIX THIS NOW.,Network,Critical
+249,dns resolution failing for some internal domains. cant reach wiki.internal either.,Network,High
+250,"printer offline, maybe network issue?",Network,Low
+251,getting IP address conflicts on my workstation since this morning. network card keeps resetting.,Network,Medium
+252,unable to ssh into production servers. could be my keys or the vpn subnet. main issue is network access.,Network,High
+253,wifi signal is really weak in the corner office by the window. drops packets constantly.,Network,Low
+254,firewall is blocking my traffic to the staging environment. need port 8080 opened.,Network,Medium
+255,network drive is disconnecting randomly and my word doc got corrupted. fix network pls.,Network,Medium
+256,latency to AWS endpoints spiked to over 400ms from the dev floor.,Network,Medium
+257,cant access internet at all after password change. ethernet port orange light blinking.,Network,High
+258,is the vpn down? authentication times out every time.,Network,High
+259,office wifi asking for a cert that expired. cant join corp network on my phone.,Network,Low
+260,my outlook wont open and also my chair is squeaking real bad. main problem is outlook.,Email,Medium
+261,"cant send emails to outside clients, getting some weird bounceback message. need this fixed asap for a pitch.",Email,High
+262,email slow,Email,Low
+263,HELP!! All my emails from the last 3 years just vanished into thin air!! Where are they?!,Email,Critical
+264,Can someone help me set up my email signature? Also my keyboard is missing the 'P' key.,Email,Low
+265,Not recieving messages from the marketing dist list. Boss says it went out but nothing in my inbox or spam.,Email,Medium
+266,password expired now i cant log into webmail or slack. main issue is email access.,Email,High
+267,calendar invites are showing up 2 hours off. time zone looks right tho.,Email,Low
+268,imap settings for mobile phone dont work anymore after the update.,Email,Medium
+269,Why does thunderbird keep crashing every time I open a PDF attachment?,Email,Medium
+270,forgot my password to corporate email again lol can u reset it,Email,Medium
+271,Out of office reply won't turn off even though I toggled it in outlook and on the web.,Email,Low
+272,Mailbox quota exceeded warning is popping up constantly but i deleted everything??,Email,Medium
+273,someone keeps trying to login to my email from russia stop them!!,Email,High
+274,can you add a shared mailbox for the project alpha team please thanks,Email,Low
+275,"Email is syncing super slow today, taking like 10 mins to get messages.",Email,Low
+276,"Exchange server is down completely, nobody in the office can send or receive mail right now.",Email,Critical
+277,mailing lists are broken and my vpn keeps disconnecting. main problem is mail.,Email,High
+278,archive folder is missing in outlook desktop app but shows up in webmail.,Email,Low
+279,phishing email got sent to everyone from my account! change my pass right now!,Email,Critical
+280,my outlook wont open and also my printer is jammed. plz fix.,Email,Medium
+281,Emails are taking like 10 mins to send. Getting annoyed.,Email,Low
+282,Password reset needed for exchange. Can't get into mail on my phone either.,Email,Medium
+283,URGENT!!! ALL COMPANY EMAILS ARE DOWN NO ONE CAN RECEIVE INBOUND MESSAGES HALP,Email,Critical
+284,cant login to webmail,Email,Medium
+285,"Where did the shared calendar go? Oh wait, also my inbox is missing half my folders from yesterday.",Email,High
+286,Getting a strange error code 0x800ccc0e when trying to sync my mail client. Does this mean I need a new laptop?,Email,Low
+287,spam filter is blocking legitimate emails from our key vendors. Need this adjusted ASAP.,Email,High
+288,mail,Email,Low
+289,"Hey IT, my signature keeps disappearing every time I restart Outlook. Not a huge deal, just annoying.",Email,Low
+290,Is our email server down? Im not getting anything since noon.,Email,Medium
+291,Need to setup a distribution list for the new project alpha team. Who do I talk to?,Email,Low
+292,ACCIDENTALLY SENT AN EMBARRASSING EMAIL TO ALL-STAFF. CAN YOU DELETE IT FROM EVERYONES INBOX RIGHT NOW PLEASE.,Email,High
+293,Thunderbird crashes every time I open a message with an image attachment. Also my mouse battery died.,Email,Low
+294,Out of office reply is not turning off even though I clicked disable twice.,Email,Low
+295,Getting bounce back errors when emailing external domains starting with .org. Only .org ones fail.,Email,Medium
+296,mailbox full warning keeps popping up even though I deleted everything. Outlook cache issue?,Email,Medium
+297,phishing email received. looks sketchy. reported it via the button but wanted to let someone know.,Email,Low
+298,cant access emails via vpn. connection drops right after authentication prompt.,Email,High
+299,pls add alias j.smith@company.com to my account,Email,Low
+300,can someone plz order me a new mouse? mine is double clicking everything and its driving me crazy. also need help setting up my second monitor if you have time.,Other,Low
+301,Need a standing desk conversion kit approved and delivered to desk 4B. Facilities said IT has to order it.,Other,Low
+302,Can I get some ergonomic wrist rests? My carpal tunnel is acting up big time.,Other,Low
+303,Where do I submit my receipts for the software conference last month? Is there a portal or do I email finance?,Other,Low
+304,pls fix chair wheels broken and rolling weirdly,Other,Low
+305,Who is the point of contact for ordering business cards now that we rebranded? Tried asking HR but they sent me here.,Other,Low
+306,Need a webcam cover for my laptop. Privacy policy stuff.,Other,Low
+307,Can someone help me update my display name in the corporate directory? It still has my maiden name and HR told me IT handles the SSO profile sync.,Other,Medium
+308,Returning old loaner laptop from when mine was in repair. Where do I drop it off? Bldg B reception?,Other,Low
+309,The coffee machine in the 3rd floor breakroom is flashing an error code about the water filter. Is that an IT thing or facilities?,Other,Low
+310,Need a USB-C hub with HDMI port for traveling. My current one died.,Other,Low
+311,Can we get more white board markers in meeting room 402? They are all dried out.,Other,Low
+312,Is there a corporate template for presentation slides? Presenting to clients tomorrow and want to make sure I am using the right branding.,Other,Low
+313,My badge stopped opening the turnstiles at the main lobby this morning. Security guard said to check with IT desk.,Other,Medium
+314,Looking for the link to download the company holiday calendar to my outlook. Can't find it on the intranet.,Other,Low
+315,Can someone recycle my old desktop tower? It's been sitting under my desk for months.,Other,Low
+316,Need a new notebook and some pens. Do we have a supply closet or do I need to request them here?,Other,Low
+317,Office keycard replacement. Lost mine at lunch.,Other,Medium
+318,Where is the lost and found? Left my umbrella in conf room B yesterday.,Other,Low
+319,Can I expense a monitor light bar for my home office setup? Manager approved it just need to know the procedure.,Other,Low
+320,"Can someone help me move my desk chair? Also my monitor flickers sometimes, but main thing is the chair height is broken and my back hurts.",Other,Low
+321,need a new keyboard mine is sticky from coffee. thx,Other,Low
+322,Where do I park my bicycle in the underground garage? Is there a keycard needed for the bike cage?,Other,Low
+323,Can we get more plant life on the 4th floor dev area? The air feels super dry and dead in here.,Other,Low
+324,Who is the point of contact for ordering business cards? HR sent me here.,Other,Low
+325,The vending machine in the 3rd floor breakroom ate my dollar and didn't give me chips. Can IT refund this or who do I talk to?,Other,Low
+326,"Borrowing a projector for a community meetup this weekend, is that allowed?",Other,Low
+327,The lights in meeting room B are buzzing really loudly and driving us nuts during standup.,Other,Medium
+328,Lost my corporate badge somewhere near the cafeteria. Need a replacement ASAP.,Other,High
+329,How do I expense the travel costs from last week's client visit? Concur is not showing my project code.,Other,Medium
+330,Conference room 4 whiteboard markers are all dried out. Can someone restock them?,Other,Low
+331,Can I install personal software on my work laptop if I promise not to use it for work? Also my mouse scroll wheel is squeaking.,Other,Low
+332,Looking for the company logo vector files for a slide deck presentation to external partners.,Other,Low
+333,The recycling bin next to my cube is overflowing and smells weird.,Other,Low
+334,Is there a specific format we need to use for out-of-office email replies?,Other,Low
+335,Can someone unlock the filing cabinet on the 2nd floor? The previous owner left and we don't have the key.,Other,Medium
+336,Emergency exit door on the west stairwell is making a weird alarm chirp every few minutes.,Other,High
+337,Need to know the process for booking the large auditorium for an all-hands next month.,Other,Low
+338,"Desk height is too low for my standing converter, is facilities or IT handling desk swaps?",Other,Low
+339,Someone took my ergonomic footrest while I was on PTO yesterday. Please help me get it back.,Other,Low
